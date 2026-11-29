@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Mithila is an open technology initiative exploring personal, adaptable workspaces for enterprise software.">
+  <meta name="theme-color" content="#101827">
+  <title>Mithila — Personal Enterprise Workspace</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="/">MITHILA<span>.</span></a>
+    <nav><a href="#vision">Vision</a><a href="#architecture">Architecture</a><a href="#principles">Principles</a><a href="https://github.com/" rel="noopener">GitHub</a></nav>
+  </header>
+  <main>
+    <section class="hero">
+      <p class="eyebrow">OPEN TECHNOLOGY INITIATIVE</p>
+      <h1>Software should adapt to people, <em>not the other way around.</em></h1>
+      <p class="lead">An open approach to personal, adaptable workspaces for enterprise software—where business capabilities are independent of the interfaces people use.</p>
+      <div class="actions"><a class="button primary" href="#vision">Explore the vision</a><a class="button secondary" href="https://github.com/">Explore the project</a></div>
+      <p class="status">Early proposal · Open for technical discussion</p>
+    </section>
+    <section class="statement" id="vision">
+      <p class="eyebrow">THE IDEA</p>
+      <h2>One business system. Different ways to work.</h2>
+      <p>People have different tasks, preferences, and levels of expertise. The software they use should let them shape their workspace without changing the business rules underneath.</p>
+      <div class="experience-grid">
+        <article><span>01</span><h3>Operational screens</h3><p>Dense, keyboard-first interfaces for high-volume work.</p></article>
+        <article><span>02</span><h3>Modern workspaces</h3><p>Flexible panels, focused views, and contextual information.</p></article>
+        <article><span>03</span><h3>Spreadsheets</h3><p>Familiar tabular workflows over governed capabilities.</p></article>
+        <article><span>04</span><h3>AI experiences</h3><p>Conversational, voice, and approved agent interfaces.</p></article>
+      </div>
+    </section>
+    <section class="architecture" id="architecture">
+      <p class="eyebrow">ARCHITECTURE</p><h2>Separate the experience from the business.</h2>
+      <p>Workspace definitions describe how approved capabilities are presented. The organisation's services remain responsible for identity, permissions, validation, business rules, and audit.</p>
+      <div class="layers"><div><b>Experience clients</b><small>Web · Spreadsheet · Chat · Voice · Agents</small></div><div><b>Workspace runtime</b><small>Renderer · Layout · Component registry · Versioning</small></div><div><b>Capability contracts</b><small>APIs · Optional protocol adapters · Events</small></div><div><b>Business systems</b><small>ERP · Finance · CRM · HR · Custom services</small></div></div>
+    </section>
+    <section id="principles">
+      <p class="eyebrow">FOUNDATION</p><h2>Personal freedom. Organisational control.</h2>
+      <div class="principle"><h3>Employees shape their workspace.</h3><p>Layouts, saved views, shortcuts, filters, and personal workflows can adapt to the individual.</p></div>
+      <div class="principle"><h3>Organisations govern the business.</h3><p>Data, identity, permissions, policies, integrations, and transaction rules remain centrally controlled.</p></div>
+      <div class="principle"><h3>AI proposes. Validated software executes.</h3><p>AI can help compose a workspace, but it cannot invent authority or bypass server-side controls.</p></div>
+    </section>
+    <section class="closing"><h2>Built for developers. Designed around people.</h2><p>Mithila is an early, open exploration. The next step is a working invoice-desk prototype and a reviewable workspace specification.</p><a class="button primary" href="https://github.com/">Follow the project on GitHub</a></section>
+  </main>
+  <footer><a class="brand" href="/">MITHILA<span>.</span></a><p>Open technology initiative · Early proposal</p><p><a href="mailto:">Contact details coming soon</a></p></footer>
+</body>
+</html>
