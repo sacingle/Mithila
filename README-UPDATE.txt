@@ -1,0 +1,1 @@
+Replace index.html and styles.css in the root of sacingle/Mithila, commit to main, and GitHub Pages will deploy automatically. This update positions Mithila around Security by Design, Resilience by Architecture, and Evolution by Design. It preserves the existing dark visual identity and describes Mithila as an early-stage initiative without claiming unproven security outcomes.
